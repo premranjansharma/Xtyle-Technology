@@ -393,7 +393,7 @@ export default function HomePage() {
               </svg>
             </Link>
             <a
-              href="mailto:xtyletechnology@gmail.com.com"
+              href="mailto:info@xtyletechnology.com"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full border border-white/10 text-white/70 font-medium text-sm hover:border-white/30 hover:text-white transition-all duration-200"
             >
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
@@ -433,7 +433,7 @@ export default function HomePage() {
           </Link>
 
         <p className="text-slate-600 text-xs text-center">
-  © {new Date().getFullYear()} Mithila Kriti · Darbhanga, Bihar
+  © {new Date().getFullYear()} XTYLE Technology · Darbhanga, Bihar
 </p>
 <p className="text-slate-600 text-xs text-center mt-1">
   Registration No: BR-10-0073293
